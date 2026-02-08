@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EDA | Academic Stress Analysis</title>
+
+<style>
+/* ===== RESET ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #2c3e50;
+  line-height: 1.65;
+  overflow-x: hidden;
+}
+
+/* ===== HEADER ===== */
+header {
+  background: #111827;
+  color: white;
+  padding: 45px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  opacity: 0.9;
+}
+
+/* ===== NAV ===== */
+nav {
+  background: #1f2933;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a, .dropbtn {
+  color: white;
+  text-decoration: none;
+  margin: 6px 12px;
+  font-size: 0.95rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+nav a:hover, .dropbtn:hover {
+  text-decoration: underline;
+}
+
+/* ===== DROPDOWN ===== */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  top: 35px;
+  left: 0;
+  background: #1f2933;
+  min-width: 200px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 2000;
+}
+
+.dropdown-content a {
+  display: block;
+  padding: 10px 14px;
+  font-size: 0.9rem;
+}
+
+.dropdown-content a:hover {
+  background: #374151;
+}
+
+/* Desktop hover */
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+/* ===== MAIN ===== */
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 30px 20px;
+  background: white;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  margin-bottom: 38px;
+}
+
+h2 {
+  font-size: 1.7rem;
+  border-bottom: 2px solid #e5e7eb;
+  padding-bottom: 6px;
+  margin-bottom: 14px;
+}
+
+p {
+  margin-bottom: 16px;
+}
+
+/* ===== FIGURES ===== */
+figure {
+  margin-top: 10px;
+}
+
+figure img {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+figcaption {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 6px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #111827;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  header h1 { font-size: 1.8rem; }
+  .subtitle { font-size: 1rem; }
+  main { padding: 20px 14px; }
+  h2 { font-size: 1.4rem; }
+
+  .dropdown-content {
+    position: static;
+    box-shadow: none;
+    width: 100%;
+  }
+
+  .dropdown:hover .dropdown-content {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+  }
+
+  nav a, .dropbtn {
+    margin: 6px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Exploratory Data Analysis of Academic Stress</h1>
+  <p class="subtitle">
+    A comprehensive statistical investigation of academic stress among students
+  </p>
+</header>
+
+<nav>
+  <a href="#abstract">Abstract</a>
+  <a href="#dataset">Dataset</a>
+
+  <div class="dropdown">
+    <button class="dropbtn">Analysis ▾</button>
+    <div class="dropdown-content">
+      <a href="#correlation">Correlation</a>
+      <a href="#habits">Habits</a>
+      <a href="#coping">Coping</a>
+      <a href="#environment">Environment</a>
+      <a href="#family">Family Pressure</a>
+      <a href="#stage">Academic Stage</a>
+      <a href="#distribution">Stress Distribution</a>
+    </div>
+  </div>
+
+  <a href="#conclusion">Conclusion</a>
+</nav>
+
+<main>
+
+<section id="abstract">
+<h2>Abstract</h2>
+<p>
+Academic stress significantly impacts students’ mental health and academic performance.
+This exploratory data analysis examines the major social, behavioral, and environmental
+factors contributing to academic stress.
+</p>
+</section>
+
+<section id="dataset">
+<h2>Dataset Description</h2>
+<p>
+The dataset consists of structured survey responses capturing academic stress levels,
+peer pressure, family expectations, lifestyle habits, coping strategies, study
+environment, and academic stage.
+</p>
+</section>
+
+<section id="correlation">
+<h2>Correlation Analysis</h2>
+<p>
+Moderate positive relationships are observed between academic stress and peer pressure,
+competition level, and family pressure, indicating that external pressures strongly
+influence student stress.
+</p>
+<figure>
+<img src="1.jpg" alt="Correlation Heatmap">
+<figcaption>Figure 1: Correlation heatmap of academic stress factors</figcaption>
+</figure>
+</section>
+
+<section id="habits">
+<h2>Impact of Lifestyle and Habits</h2>
+<p>
+Students reporting unhealthy lifestyle habits exhibit higher stress levels, highlighting
+the role of daily routines in academic well-being.
+</p>
+<figure>
+<img src="2.jpg" alt="Bad Habits">
+<figcaption>Figure 2: Bad habits vs academic stress</figcaption>
+</figure>
+</section>
+
+<section id="coping">
+<h2>Coping Strategies</h2>
+<p>
+Effective coping strategies such as rational analysis and social support are associated
+with lower stress, while emotional breakdowns significantly increase stress.
+</p>
+<figure>
+<img src="3.jpg" alt="Coping Strategies">
+<figcaption>Figure 3: Stress by coping strategy</figcaption>
+</figure>
+</section>
+
+<section id="environment">
+<h2>Study Environment</h2>
+<p>
+Peaceful study environments correspond to lower stress levels, whereas disrupted
+environments significantly increase academic stress.
+</p>
+<figure>
+<img src="4.jpg" alt="Study Environment">
+<figcaption>Figure 4: Stress by study environment</figcaption>
+</figure>
+</section>
+
+<section id="family">
+<h2>Family Academic Pressure</h2>
+<p>
+Higher family academic pressure is consistently associated with increased academic
+stress, emphasizing the need for balanced expectations.
+</p>
+<figure>
+<img src="5.jpg" alt="Family Pressure">
+<figcaption>Figure 5: Family academic pressure vs stress</figcaption>
+</figure>
+</section>
+
+<section id="stage">
+<h2>Academic Stage</h2>
+<p>
+High school students display higher stress variability compared to undergraduate and
+postgraduate students.
+</p>
+<figure>
+<img src="6.jpg" alt="Academic Stage">
+<figcaption>Figure 6: Stress by academic stage</figcaption>
+</figure>
+</section>
+
+<section id="distribution">
+<h2>Stress Distribution</h2>
+<p>
+Most students fall within the moderate-to-high stress range, demonstrating the widespread
+nature of academic stress.
+</p>
+<figure>
+<img src="7.jpg"Stress Distribution">
+<figcaption>Figure 7: Distribution of academic stress</figcaption>
+</figure>
+</section>
+
+<section id="conclusion">
+<h2>Conclusion</h2>
+<p>
+Academic stress is influenced by multiple interconnected factors including social
+pressure, family expectations, lifestyle habits, coping mechanisms, and study
+environment. Addressing these factors holistically can improve student well-being.
+</p>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Academic Stress EDA | Prepared by Your Name</p>
+</footer>
+
+<script>
+/* Mobile dropdown toggle */
+const btn = document.querySelector('.dropbtn');
+const menu = document.querySelector('.dropdown-content');
+
+btn.addEventListener('click', () => {
+  menu.style.display = menu.style.display === 'block' ? 'none' : 'block';
+});
+</script>
+
+</body>
+</html>
